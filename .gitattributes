@@ -1,0 +1,6 @@
+# Dokumen Word bersifat biner — jangan di-diff/merge sebagai teks
+*.docx binary
+*.doc binary
+# Normalisasi baris untuk teks
+*.md text
+*.py text
